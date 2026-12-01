@@ -110,6 +110,8 @@ body {
                     width: 100%;
                     border: 2px solid var(--rose);
                     border-radius: 5px;
+                    width: 390px;
+                    height: auto;
                 }
             }
         }
@@ -124,4 +126,5 @@ body {
     main h1 {
         border-bottom: 1px solid var(--rose);
     }
+
 }
